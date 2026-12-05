@@ -1,0 +1,51 @@
+{
+    "model": "Hybrid (IndoBERT + TextCNN)",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "best_threshold": 0.1,
+    "summary_metrics": {
+        "test_loss": 0.0026555451004069844,
+        "accuracy": 0.9962949240459429,
+        "precision_class_1": 0.9245283018867925,
+        "recall_class_1": 0.98,
+        "f1_score_class_1": 0.9514563106796117,
+        "f1_score_macro": 0.9747651353089892,
+        "auc_roc": 0.9996267795305886
+    },
+    "confusion_matrix": [
+        [
+            2591,
+            8
+        ],
+        [
+            2,
+            98
+        ]
+    ],
+    "classification_report": {
+        "0": {
+            "precision": 0.9992286926340147,
+            "recall": 0.996921893035783,
+            "f1-score": 0.9980739599383667,
+            "support": 2599.0
+        },
+        "1": {
+            "precision": 0.9245283018867925,
+            "recall": 0.98,
+            "f1-score": 0.9514563106796117,
+            "support": 100.0
+        },
+        "accuracy": 0.9962949240459429,
+        "macro avg": {
+            "precision": 0.9618784972604035,
+            "recall": 0.9884609465178915,
+            "f1-score": 0.9747651353089892,
+            "support": 2699.0
+        },
+        "weighted avg": {
+            "precision": 0.9964609864188527,
+            "recall": 0.9962949240459429,
+            "f1-score": 0.9963467406253338,
+            "support": 2699.0
+        }
+    }
+}
